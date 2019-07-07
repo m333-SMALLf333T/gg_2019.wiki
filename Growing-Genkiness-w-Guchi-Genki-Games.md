@@ -1,5 +1,5 @@
-War Against Wednesdays
-Slasher Arenas
-alis volat propriis
+* War Against Wednesdays
+* Slasher Arenas
+* alis volat propriis
 
 
